@@ -1,0 +1,16 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": ["src"],
+  "include": ["src", "tests"],
+  "exclude": [
+    "**/.*",
+    ".venv",
+    "**/__pycache__",
+    "**/node_modules",
+    "src/quantlab.egg-info"
+  ],
+  "reportMissingImports": "error",
+  "reportMissingTypeStubs": "none",
+  "typeCheckingMode": "standard"
+}

@@ -1,0 +1,9 @@
+# Normalize line endings: always store LF in the repository and check out
+# LF in working copies (safe for Python and all text tooling in this repo).
+* text=auto eol=lf
+
+# Explicitly mark binary assets so they are never line-ending converted.
+*.png binary
+*.ico binary
+*.whl binary
+*.gz binary

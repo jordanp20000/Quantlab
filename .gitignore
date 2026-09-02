@@ -1,0 +1,49 @@
+# cspell:ignore venv
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+# cspell:ignore pycache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+dist-final-check/
+build/
+
+# Data files
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/sample_ohlcv.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Jupyter Notebook
+# cspell:ignore ipynb
+.ipynb_checkpoints
+
+# Generated outputs
+reports/
+logs/
+plots/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp*
+*.tmp
