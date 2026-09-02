@@ -186,7 +186,10 @@ class TestValidation:
 
     def test_custom_required_columns(self, dm: DatasetManager) -> None:
         """Custom required columns that exist should load fine."""
-        dm_custom = DatasetManager(required_columns={"system_time", "midpoint", "spread"})
+        dm_custom = DatasetManager(
+            raw_dir=dm.raw_dir,
+            required_columns={"system_time", "midpoint", "spread"},
+        )
         df = dm_custom.load("BTC", "1min")
         assert "midpoint" in df.columns
 
